@@ -15,7 +15,7 @@ while cap.isOpened():
         break
     frame_no += 1
 
-    results = model.predict(frame, conf=0.55, verbose=False)
+    results = model.predict(frame, conf=0.7, verbose=False)
 
     img = results[0].orig_img
 
